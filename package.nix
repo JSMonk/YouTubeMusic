@@ -12,6 +12,7 @@
   libsoup_3,
   openssl,
   xz,
+  gst_all_1,
   gsettings-desktop-schemas
 }:
 
