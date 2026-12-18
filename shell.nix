@@ -26,6 +26,7 @@ let
 in pkgs.mkShell {
   packages = with pkgs; [
     nodejs
+    pnpm
     rustc
     cargo
     pkg-config

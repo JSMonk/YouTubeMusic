@@ -61,7 +61,7 @@ stdenv.mkDerivation {
     install -Dm755 "$src/youtube-music" "$out/bin/youtube-music"
 
     install -Dm644 ${./assets/icon.svg} \
-      "$out/share/icons/hicolor/scalable/apps/griply.svg"
+      "$out/share/icons/hicolor/scalable/apps/youtube-music.svg"
 
     cat > "$out/share/applications/youtube-music.desktop" <<EOF
     [Desktop Entry]
